@@ -1,0 +1,32 @@
+# Установка поведения окончаний строк для всех файлов
+* text=auto
+
+# Явно указываем для текстовых файлов использовать LF
+*.py text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+*.json text eol=lf
+*.env text eol=lf
+*.gitignore text eol=lf
+*.gitattributes text eol=lf
+
+# Бинарные файлы
+*.db binary
+*.sqlite binary
+*.sqlite3 binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.pdf binary
+*.zip binary
+*.tar binary
+*.gz binary
+
+# Исключения для Windows специфичных файлов
+*.bat text eol=crlf
+*.cmd text eol=crlf
+*.ps1 text eol=crlf
